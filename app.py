@@ -7,7 +7,7 @@ app = Flask(__name__)
 def favorito():
     return jsonify(
         nombre="Brandon Eduardo Pablo Garcia",
-        cancion="The Weeknd - Stargirl Interlude ft. Lana Del Rey",
+        album_favorito="Strarboy",
     )
 
 
